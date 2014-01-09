@@ -66,7 +66,7 @@ http://www.gnu.org/software/src-highlite -->
 <i><font color="#808080">//deprecated; no need to call save, each call above has intrinsic save</font></i>
 <font color="#0000FF">$success</font><font color="#000000">:=</font><b><i><font color="#000080">EK EVENT Save </font></i></b><font color="#000000">(</font><font color="#0000FF">$event</font><font color="#000000">)</font>
 
-<i><font color="#808080">//...but you do need to commit for the reminder to stick</font></i>
+<i><font color="#808080">//...but you do need to commit for the event to stick</font></i>
 <b><font color="#009900">ASSERT</font></b><font color="#000000">(</font><font color="#000000">1</font><font color="#000000">=</font><b><i><font color="#000080">EK STORE Commit </font></i></b><font color="#000000">;</font><font color="#000000">"commit failed"</font><font color="#000000">)</font>
 </tt></pre>
 
