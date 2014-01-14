@@ -51,6 +51,9 @@ http://www.gnu.org/software/src-highlite -->
 </tt></pre>
 
 Access Events.
+
+Take care when moving around an event. The start date must be before the end date at all times, so to move an event forward you set the end date first, whereas to move an event backwards you set the start date first.
+
 <!-- Generator: GNU source-highlight 3.1.6
 by Lorenzo Bettini
 http://www.lorenzobettini.it
