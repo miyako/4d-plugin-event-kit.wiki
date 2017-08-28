@@ -54,6 +54,21 @@ Access Events.
 
 Take care when moving around an event. The start date must be before the end date at all times, so to move an event forward you set the end date first, whereas to move an event backwards you set the start date first.
 
+**Note**: Changes are now committed immediately.
+
+```
+  //defaultCalendarForNewEvents if none specified
+  //by default, the start date and end date are set to now
+$event:=EK EVENT Create   //also commit
+
+$success:=EK ITEM Set title ($event;"new event")  //save and commit
+$success:=EK ITEM Get title ($event;$title)
+$success:=EK EVENT Remove ($event)  //remove and commit
+$success:=EK ITEM Get title ($event;$title)  //the event no longer exists
+```
+
+### Old Example
+
 <!-- Generator: GNU source-highlight 3.1.6
 by Lorenzo Bettini
 http://www.lorenzobettini.it
@@ -92,4 +107,3 @@ http://www.gnu.org/software/src-highlite -->
 <i><font color="#808080">//...but you do need to commit for the reminder to stick</font></i>
 <b><font color="#009900">ASSERT</font></b><font color="#000000">(</font><font color="#000000">1</font><font color="#000000">=</font><b><i><font color="#000080">EK STORE Commit </font></i></b><font color="#000000">;</font><font color="#000000">"commit failed"</font><font color="#000000">)</font>
 </tt></pre>
-
